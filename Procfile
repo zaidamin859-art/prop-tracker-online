@@ -1,0 +1,1 @@
+web: gunicorn prop_tracker_web_app:app
